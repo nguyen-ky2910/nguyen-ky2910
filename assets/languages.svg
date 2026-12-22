@@ -129,7 +129,7 @@
           data-testid="lang-progress"
           x="0"
           y="0"
-          width="141.19"
+          width="141.16"
           height="8"
           fill="#f34b7d"
         />
@@ -137,9 +137,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="141.19"
+          x="141.16"
           y="0"
-          width="34.35"
+          width="34.34"
           height="8"
           fill="#555555"
         />
@@ -147,9 +147,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="175.54"
+          x="175.5"
           y="0"
-          width="22.53"
+          width="22.52"
           height="8"
           fill="#3572A5"
         />
@@ -157,9 +157,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="198.07"
+          x="198.02"
           y="0"
-          width="14.04"
+          width="14.1"
           height="8"
           fill="#e34c26"
         />
@@ -167,7 +167,7 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="212.10999999999999"
+          x="212.12"
           y="0"
           width="13.23"
           height="8"
@@ -177,9 +177,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="225.33999999999997"
+          x="225.35"
           y="0"
-          width="10.37"
+          width="10.36"
           height="8"
           fill="#f1e05a"
         />
@@ -189,7 +189,7 @@
           data-testid="lang-progress"
           x="235.70999999999998"
           y="0"
-          width="19.05"
+          width="19.04"
           height="8"
           fill="#3178c6"
         />
@@ -197,7 +197,7 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="244.76"
+          x="244.74999999999997"
           y="0"
           width="15.25"
           height="8"
@@ -210,7 +210,7 @@
     <g class="stagger" style="animation-delay: 450ms">
       <circle cx="5" cy="6" r="5" fill="#f34b7d" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        C++ 56.48%
+        C++ 56.46%
       </text>
     </g>
   </g><g transform="translate(0, 25)">
@@ -231,7 +231,7 @@
     <g class="stagger" style="animation-delay: 900ms">
       <circle cx="5" cy="6" r="5" fill="#e34c26" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        HTML 5.62%
+        HTML 5.64%
       </text>
     </g>
   </g></g><g transform="translate(150, 0)"><g transform="translate(0, 0)">
