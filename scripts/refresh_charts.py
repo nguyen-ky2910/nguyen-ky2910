@@ -28,6 +28,14 @@ CARDS = {
     "streak.svg": f"https://streak-stats.demolab.com/?user={USER}&{STYLE}",
 }
 
+LANDSCAPE_LEVELS = (
+    (0, "0", ("#202e50", "#131d39", "#172543")),
+    (1, "1–2", ("#5beedd", "#218e97", "#18616f")),
+    (3, "3–5", ("#ab9dff", "#7051ca", "#48358d")),
+    (6, "6–9", ("#ff8ccf", "#cb4b98", "#8d306b")),
+    (10, "10+", ("#ffe091", "#e69849", "#a75e32")),
+)
+
 
 def fetch(url):
     headers = {"User-Agent": "github-profile-charts"}
@@ -136,32 +144,148 @@ def contribution_days():
     return counts
 
 
-def landscape_chart(counts):
-    start, end = min(counts), max(counts)
-    sunday = start - timedelta(days=(start.weekday() + 1) % 7)
-    peak = max(max(counts.values()), 1)
-    body = [
-        label(30, 34, "Contribution landscape", 22, color="#f1f5f9"),
-        label(30, 56, f"{start:%d %b %Y} – {end:%d %b %Y} · {sum(counts.values())} contributions"),
+def isometric_tile(x, y, height, colors):
+    cap, front, side = colors
+    top = y - height
+    return (
+        f'<path d="M{x - 10:.1f} {top + 9.4:.1f}l14 3.1v{height:.1f}l-14 -3.1z" fill="{front}"/>'
+        f'<path d="M{x + 14:.1f} {top + 3.1:.1f}l-10 9.4v{height:.1f}l10 -9.4z" fill="{side}"/>'
+        f'<path d="M{x:.1f} {top:.1f}l14 3.1l-10 9.4l-14 -3.1z" fill="{cap}"/>'
+    )
+
+
+def monthly_activity(months):
+    peak_month = max(months, key=months.get)
+    peak = months[peak_month]
+    caption = f"Peak {peak_month:%b %Y} · {peak:,}" if peak else "0 contributions"
+    step = 283 / len(months)
+    parts = [
+        '<rect x="36.5" y="448.5" width="323" height="103" rx="14" fill="#111a35" stroke="#2e3a5c"/>',
+        label(52, 472, "Monthly totals", 15, color="#eaf0ff"),
+        label(343, 472, caption, 12, "end", "#89c4dd"),
+        '<path d="M53 526.5H343" stroke="#354362"/>',
     ]
-    # Draw from back to front so each column can occlude the ones behind it.
-    for day in sorted(counts, key=lambda day: (day - sunday).days % 7):
-        week, weekday = divmod((day - sunday).days, 7)
-        x, y = 32 + 15 * week + 6 * weekday, 141 + 9 * weekday
+    for i, (month, total) in enumerate(months.items()):
+        width = min(step * 0.66, 35)
+        x = 56 + i * step
+        height = 2 + 40 * total / max(peak, 1)
+        fill = "url(#monthly)" if total else "#354362"
+        parts.append(
+            f'<rect x="{x:.1f}" y="{526 - height:.1f}" width="{width:.1f}" '
+            f'height="{height:.1f}" rx="2" fill="{fill}"><title>{month:%B %Y}: {total:,} contributions</title></rect>'
+        )
+        if i % 3 == 0:
+            parts.append(label(round(x + width / 2, 1), 543, month.strftime("%b"), 11, "middle", "#aebee2"))
+    return "\n".join(parts)
+
+
+def landscape_chart(counts):
+    days = sorted(counts)
+    start, end = days[0], days[-1]
+    sunday = start - timedelta(days=(start.weekday() + 1) % 7)
+    peak = max(counts.values())
+    total = sum(counts.values())
+    active = sum(count > 0 for count in counts.values())
+    months = Counter()
+    longest = streak = 0
+    cells = []
+    for day in days:
         count = counts[day]
-        top = y - (4 + 49 * (count / peak) ** 0.65 if count else 0)
-        cap, front, side = ("#a7f3d0", "#189675", "#106b61") if count else ("#27364a", "", "")
-        body.append(f'<g><title>{day}: {count} contributions</title>')
-        if count:
-            body.append(f'<path d="M{x} {top}l12 0v{y-top}h-12z" fill="{front}"/>')
-            body.append(f'<path d="M{x+12} {top}l5 -4v{y-top}l-5 4z" fill="{side}"/>')
-        body.append(f'<path d="M{x} {top}l5 -4h12l-5 4z" fill="{cap}"/></g>')
-    for day in counts:
-        if day.day == 1 and (day - start).days >= 14:
-            x = 32 + 15 * ((day - sunday).days // 7)
-            body.append(label(x, 221, day.strftime("%b"), 12))
-    body.append(label(30, 249, "Each tile represents one day. Taller columns show more contributions.", 12))
-    return svg(900, 266, "Annual GitHub contribution activity in 3D", body)
+        months[day.replace(day=1)] += count
+        streak = streak + 1 if count else 0
+        longest = max(longest, streak)
+        week, weekday = divmod((day - sunday).days, 7)
+        cells.append((147 + 15.2 * week - 10.8 * weekday, 288 + 3.25 * week + 10.2 * weekday, day))
+
+    body = [
+        '<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="626" viewBox="0 0 1000 626" '
+        'role="img" aria-labelledby="title description">',
+        '<title id="title">A year on GitHub</title>',
+        f'<desc id="description">{start} to {end}. {total:,} contributions on {active} days. '
+        f'Longest streak: {longest} days. Best day: {peak} contributions. '
+        'Each tile is one day. Color and height show the number of contributions.</desc>',
+        '''<defs>
+  <linearGradient id="background" x2="1" y2="1">
+    <stop stop-color="#101b34"/><stop offset="0.56" stop-color="#10132d"/><stop offset="1" stop-color="#211436"/>
+  </linearGradient>
+  <linearGradient id="spectrum">
+    <stop stop-color="#5beedd"/><stop offset="0.45" stop-color="#ab9dff"/>
+    <stop offset="0.74" stop-color="#ff8ccf"/><stop offset="1" stop-color="#ffe091"/>
+  </linearGradient>
+  <linearGradient id="monthly" x2="0" y2="1">
+    <stop stop-color="#67eadc"/><stop offset="1" stop-color="#656edf"/>
+  </linearGradient>
+  <radialGradient id="right-halo">
+    <stop stop-color="#8b52c6" stop-opacity="0.24"/><stop offset="1" stop-color="#8b52c6" stop-opacity="0"/>
+  </radialGradient>
+  <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+    <circle cx="2" cy="2" r="1" fill="#91a4df" fill-opacity="0.15"/>
+  </pattern>
+  <clipPath id="frame"><rect x="1" y="1" width="998" height="624" rx="24"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+  <path d="M0 0H1000V626H0Z" fill="url(#background)"/>
+  <ellipse cx="812" cy="395" rx="310" ry="229" fill="url(#right-halo)"/>
+  <rect x="35" y="208" width="930" height="346" fill="url(#dots)"/>
+  <path d="M0 2H1000" stroke="url(#spectrum)" stroke-width="4"/>
+  <g fill="none" stroke="#7495cc" stroke-opacity="0.28">
+    <path d="M488 60h40l15-15h49l13 13h27m-105 11h24l15-15h21m370 208h-27l-14 14h-35l-14-14h-34m116 16h-12l-14 14h-29m-672 88h-38l-13 13H79l-16 16H36"/>
+    <circle cx="632" cy="58" r="3"/><circle cx="488" cy="60" r="3"/>
+    <circle cx="830" cy="262" r="3"/><circle cx="224" cy="380" r="3"/>
+  </g>
+</g>
+<rect x="1" y="1" width="998" height="624" rx="24" fill="none" stroke="#53547d"/>
+<g font-family="system-ui, -apple-system, Segoe UI, sans-serif">''',
+        '<text x="36" y="68" fill="#f5f6ff" font-size="39" font-weight="750">A year on GitHub</text>',
+        '<rect x="671.5" y="37.5" width="292" height="40" rx="20" fill="#151d39" stroke="#3d486e"/>',
+        label(817, 63, f"{start:%d %b %Y} – {end:%d %b %Y}", 16, "middle", "#e0e8ff"),
+    ]
+    metrics = (
+        ("Contributions", f"{total:,}", "#5beedd"),
+        ("Active days", f"{active:,}", "#ab9dff"),
+        ("Longest streak", f"{longest} {'day' if longest == 1 else 'days'}", "#ff8ccf"),
+        ("Best day", f"{peak:,}", "#ffe091"),
+    )
+    for i, (name, value, accent) in enumerate(metrics):
+        x = 36 + 235 * i
+        body.extend((
+            f'<rect x="{x + 0.5}" y="104.5" width="222" height="86" rx="14" fill="#141d38" stroke="#344161"/>',
+            f'<path d="M{x + 16} 105h36" stroke="{accent}" stroke-width="2" stroke-linecap="round"/>',
+            label(x + 17, 133, name, 15, color="#c3cfee"),
+            f'<text x="{x + 17}" y="173" fill="{accent}" font-size="34" font-weight="750">{escape(value)}</text>',
+        ))
+
+    # Store each week on the long axis and paint the projected columns from back to front.
+    last_week = (end - sunday).days // 7
+    right_x, right_y = 147 + 15.2 * last_week, 288 + 3.25 * last_week
+    body.append(
+        f'<path d="M145 291L{right_x + 20:.1f} {right_y + 8:.1f}l-76 73L66 365z" '
+        'fill="#0c132b" stroke="#455582" stroke-width="1.2"/>'
+    )
+    for x, y, day in sorted(cells, key=lambda item: item[1]):
+        count = counts[day]
+        height = 2.5 if count == 0 else 6 + 68 * (count / peak) ** 0.65
+        colors = next(colors for minimum, _, colors in reversed(LANDSCAPE_LEVELS) if count >= minimum)
+        body.append(f'<g><title>{day}: {count} contributions</title>{isometric_tile(x, y, height, colors)}</g>')
+    for month in months:
+        if (month - start).days < 7:
+            continue
+        week = (month - sunday).days // 7
+        x, y = 72 + 15.2 * week, 366 + 3.25 * week
+        body.append(f'<path d="M{x:.1f} {y:.1f}l-4 5" stroke="#7484ad"/>')
+        body.append(label(round(x - 5, 1), round(y + 20, 1), month.strftime("%b"), 13, "middle", "#becbf0"))
+
+    body.extend((
+        monthly_activity(months),
+        '<rect x="36.5" y="566.5" width="927" height="38" rx="12" fill="#111a35" stroke="#344161"/>',
+        label(53, 591, "Contributions per day", 14, color="#e2eaff"),
+    ))
+    for i, (_, name, (cap, front, side)) in enumerate(LANDSCAPE_LEVELS):
+        x = 541 + 84 * i
+        body.append(isometric_tile(x, 583, 4, (cap, front, side)))
+        body.append(label(x + 23, 591, name, 14, color="#d7e3ff"))
+    body.append("</g></svg>")
+    return "\n".join(body) + "\n"
 
 
 def refresh_cards():

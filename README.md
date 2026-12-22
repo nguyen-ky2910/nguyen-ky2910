@@ -8,6 +8,12 @@
 
 </div>
 
+## Contribution landscape
+
+<a href="https://github.com/nguyen-ky2910#contributions-calendar"><img src="assets/contributions-3d.svg" alt="GitHub contribution landscape with daily counts, active days, streak and monthly totals" width="100%" /></a>
+
+<sub>Each tile is one day. Taller columns show more contributions. [Updated daily by GitHub Actions](https://github.com/nguyen-ky2910/nguyen-ky2910/actions/workflows/profile-charts.yml).</sub>
+
 ## About me
 
 I'm focused on **digital IC design**, especially the path from **RTL and FPGA prototyping** to **ASIC physical design**. I enjoy tracing a problem across abstraction levels, from a mismatch in a simulation waveform to a critical path in a post-route timing report.
@@ -98,9 +104,3 @@ Studying place-and-route flows in **Innovus** and **ICC2**, and setup/hold repor
 - [GEMM FPGA project website source](https://github.com/nguyen-ky2910/WEB_GEMM_32x32_FPGT)
 
 </details>
-
-## Contribution landscape
-
-<img src="assets/contributions-3d.svg" alt="Annual GitHub contribution calendar as a 3D landscape" width="100%" />
-
-<sub>Charts are refreshed daily by [GitHub Actions](https://github.com/nguyen-ky2910/nguyen-ky2910/actions/workflows/profile-charts.yml).</sub>
