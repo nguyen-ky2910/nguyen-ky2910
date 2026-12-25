@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="626" viewBox="0 0 1000 626" role="img" aria-labelledby="title description">
 <title id="title">A year on GitHub</title>
-<desc id="description">2025-12-21 to 2026-12-24. 129 contributions on 32 days. Longest streak: 7 days. Best day: 18 contributions. Each tile is one day. Color and height show the number of contributions.</desc>
+<desc id="description">2025-12-21 to 2026-12-25. 139 contributions on 33 days. Longest streak: 8 days. Best day: 18 contributions. Each tile is one day. Color and height show the number of contributions.</desc>
 <defs>
   <linearGradient id="background" x2="1" y2="1">
     <stop stop-color="#101b34"/><stop offset="0.56" stop-color="#10132d"/><stop offset="1" stop-color="#211436"/>
@@ -35,19 +35,19 @@
 <g font-family="system-ui, -apple-system, Segoe UI, sans-serif">
 <text x="36" y="68" fill="#f5f6ff" font-size="39" font-weight="750">A year on GitHub</text>
 <rect x="671.5" y="37.5" width="292" height="40" rx="20" fill="#151d39" stroke="#3d486e"/>
-<text x="817" y="63" font-size="16" text-anchor="middle" fill="#e0e8ff">21 Dec 2025 – 24 Dec 2026</text>
+<text x="817" y="63" font-size="16" text-anchor="middle" fill="#e0e8ff">21 Dec 2025 – 25 Dec 2026</text>
 <rect x="36.5" y="104.5" width="222" height="86" rx="14" fill="#141d38" stroke="#344161"/>
 <path d="M52 105h36" stroke="#5beedd" stroke-width="2" stroke-linecap="round"/>
 <text x="53" y="133" font-size="15" text-anchor="start" fill="#c3cfee">Contributions</text>
-<text x="53" y="173" fill="#5beedd" font-size="34" font-weight="750">129</text>
+<text x="53" y="173" fill="#5beedd" font-size="34" font-weight="750">139</text>
 <rect x="271.5" y="104.5" width="222" height="86" rx="14" fill="#141d38" stroke="#344161"/>
 <path d="M287 105h36" stroke="#ab9dff" stroke-width="2" stroke-linecap="round"/>
 <text x="288" y="133" font-size="15" text-anchor="start" fill="#c3cfee">Active days</text>
-<text x="288" y="173" fill="#ab9dff" font-size="34" font-weight="750">32</text>
+<text x="288" y="173" fill="#ab9dff" font-size="34" font-weight="750">33</text>
 <rect x="506.5" y="104.5" width="222" height="86" rx="14" fill="#141d38" stroke="#344161"/>
 <path d="M522 105h36" stroke="#ff8ccf" stroke-width="2" stroke-linecap="round"/>
 <text x="523" y="133" font-size="15" text-anchor="start" fill="#c3cfee">Longest streak</text>
-<text x="523" y="173" fill="#ff8ccf" font-size="34" font-weight="750">7 days</text>
+<text x="523" y="173" fill="#ff8ccf" font-size="34" font-weight="750">8 days</text>
 <rect x="741.5" y="104.5" width="222" height="86" rx="14" fill="#141d38" stroke="#344161"/>
 <path d="M757 105h36" stroke="#ffe091" stroke-width="2" stroke-linecap="round"/>
 <text x="758" y="133" font-size="15" text-anchor="start" fill="#c3cfee">Best day</text>
@@ -419,6 +419,7 @@
 <g><title>2026-11-21: 0 contributions</title><path d="M786.6 508.8l14 3.1v2.5l-14 -3.1z" fill="#131d39"/><path d="M810.6 502.6l-10 9.4v2.5l10 -9.4z" fill="#172543"/><path d="M796.6 499.4l14 3.1l-10 9.4l-14 -3.1z" fill="#202e50"/></g>
 <g><title>2026-12-18: 5 contributions</title><path d="M858.2 478.6l14 3.1v35.6l-14 -3.1z" fill="#7051ca"/><path d="M882.2 472.3l-10 9.4v35.6l10 -9.4z" fill="#48358d"/><path d="M868.2 469.2l14 3.1l-10 9.4l-14 -3.1z" fill="#ab9dff"/></g>
 <g><title>2026-11-28: 0 contributions</title><path d="M801.8 512.1l14 3.1v2.5l-14 -3.1z" fill="#131d39"/><path d="M825.8 505.8l-10 9.4v2.5l10 -9.4z" fill="#172543"/><path d="M811.8 502.7l14 3.1l-10 9.4l-14 -3.1z" fill="#202e50"/></g>
+<g><title>2026-12-25: 10 contributions</title><path d="M873.4 465.0l14 3.1v52.4l-14 -3.1z" fill="#e69849"/><path d="M897.4 458.7l-10 9.4v52.4l10 -9.4z" fill="#a75e32"/><path d="M883.4 455.6l14 3.1l-10 9.4l-14 -3.1z" fill="#ffe091"/></g>
 <g><title>2026-12-05: 4 contributions</title><path d="M817.0 486.3l14 3.1v31.6l-14 -3.1z" fill="#7051ca"/><path d="M841.0 480.0l-10 9.4v31.6l10 -9.4z" fill="#48358d"/><path d="M827.0 476.9l14 3.1l-10 9.4l-14 -3.1z" fill="#ab9dff"/></g>
 <g><title>2026-12-12: 10 contributions</title><path d="M832.2 468.7l14 3.1v52.4l-14 -3.1z" fill="#e69849"/><path d="M856.2 462.4l-10 9.4v52.4l10 -9.4z" fill="#a75e32"/><path d="M842.2 459.3l14 3.1l-10 9.4l-14 -3.1z" fill="#ffe091"/></g>
 <g><title>2026-12-19: 11 contributions</title><path d="M847.4 469.0l14 3.1v55.4l-14 -3.1z" fill="#e69849"/><path d="M871.4 462.7l-10 9.4v55.4l10 -9.4z" fill="#a75e32"/><path d="M857.4 459.6l14 3.1l-10 9.4l-14 -3.1z" fill="#ffe091"/></g>
@@ -448,25 +449,25 @@
 <text x="811.8" y="545.2" font-size="13" text-anchor="middle" fill="#becbf0">Dec</text>
 <rect x="36.5" y="448.5" width="323" height="103" rx="14" fill="#111a35" stroke="#2e3a5c"/>
 <text x="52" y="472" font-size="15" text-anchor="start" fill="#eaf0ff">Monthly totals</text>
-<text x="343" y="472" font-size="12" text-anchor="end" fill="#89c4dd">Peak Dec 2026 · 61</text>
+<text x="343" y="472" font-size="12" text-anchor="end" fill="#89c4dd">Peak Dec 2026 · 71</text>
 <path d="M53 526.5H343" stroke="#354362"/>
 <rect x="56.0" y="524.0" width="14.4" height="2.0" rx="2" fill="#354362"><title>December 2025: 0 contributions</title></rect>
 <text x="63.2" y="543" font-size="11" text-anchor="middle" fill="#aebee2">Dec</text>
-<rect x="77.8" y="522.0" width="14.4" height="4.0" rx="2" fill="url(#monthly)"><title>January 2026: 3 contributions</title></rect>
+<rect x="77.8" y="522.3" width="14.4" height="3.7" rx="2" fill="url(#monthly)"><title>January 2026: 3 contributions</title></rect>
 <rect x="99.5" y="524.0" width="14.4" height="2.0" rx="2" fill="#354362"><title>February 2026: 0 contributions</title></rect>
 <rect x="121.3" y="524.0" width="14.4" height="2.0" rx="2" fill="#354362"><title>March 2026: 0 contributions</title></rect>
 <text x="128.5" y="543" font-size="11" text-anchor="middle" fill="#aebee2">Mar</text>
 <rect x="143.1" y="524.0" width="14.4" height="2.0" rx="2" fill="#354362"><title>April 2026: 0 contributions</title></rect>
-<rect x="164.8" y="522.0" width="14.4" height="4.0" rx="2" fill="url(#monthly)"><title>May 2026: 3 contributions</title></rect>
-<rect x="186.6" y="517.4" width="14.4" height="8.6" rx="2" fill="url(#monthly)"><title>June 2026: 10 contributions</title></rect>
+<rect x="164.8" y="522.3" width="14.4" height="3.7" rx="2" fill="url(#monthly)"><title>May 2026: 3 contributions</title></rect>
+<rect x="186.6" y="518.4" width="14.4" height="7.6" rx="2" fill="url(#monthly)"><title>June 2026: 10 contributions</title></rect>
 <text x="193.8" y="543" font-size="11" text-anchor="middle" fill="#aebee2">Jun</text>
 <rect x="208.4" y="524.0" width="14.4" height="2.0" rx="2" fill="#354362"><title>July 2026: 0 contributions</title></rect>
-<rect x="230.2" y="510.2" width="14.4" height="15.8" rx="2" fill="url(#monthly)"><title>August 2026: 21 contributions</title></rect>
+<rect x="230.2" y="512.2" width="14.4" height="13.8" rx="2" fill="url(#monthly)"><title>August 2026: 21 contributions</title></rect>
 <rect x="251.9" y="524.0" width="14.4" height="2.0" rx="2" fill="#354362"><title>September 2026: 0 contributions</title></rect>
 <text x="259.1" y="543" font-size="11" text-anchor="middle" fill="#aebee2">Sep</text>
-<rect x="273.7" y="510.2" width="14.4" height="15.8" rx="2" fill="url(#monthly)"><title>October 2026: 21 contributions</title></rect>
-<rect x="295.5" y="517.4" width="14.4" height="8.6" rx="2" fill="url(#monthly)"><title>November 2026: 10 contributions</title></rect>
-<rect x="317.2" y="484.0" width="14.4" height="42.0" rx="2" fill="url(#monthly)"><title>December 2026: 61 contributions</title></rect>
+<rect x="273.7" y="512.2" width="14.4" height="13.8" rx="2" fill="url(#monthly)"><title>October 2026: 21 contributions</title></rect>
+<rect x="295.5" y="518.4" width="14.4" height="7.6" rx="2" fill="url(#monthly)"><title>November 2026: 10 contributions</title></rect>
+<rect x="317.2" y="484.0" width="14.4" height="42.0" rx="2" fill="url(#monthly)"><title>December 2026: 71 contributions</title></rect>
 <text x="324.4" y="543" font-size="11" text-anchor="middle" fill="#aebee2">Dec</text>
 <rect x="36.5" y="566.5" width="927" height="38" rx="12" fill="#111a35" stroke="#344161"/>
 <text x="53" y="591" font-size="14" text-anchor="start" fill="#e2eaff">Contributions per day</text>
