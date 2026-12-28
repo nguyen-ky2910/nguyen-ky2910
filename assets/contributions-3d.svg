@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="626" viewBox="0 0 1000 626" role="img" aria-labelledby="title description">
 <title id="title">A year on GitHub</title>
-<desc id="description">2025-12-28 to 2026-12-27. 149 contributions on 34 days. Longest streak: 9 days. Best day: 18 contributions. Each tile is one day. Color and height show the number of contributions.</desc>
+<desc id="description">2025-12-28 to 2026-12-28. 153 contributions on 35 days. Longest streak: 10 days. Best day: 18 contributions. Each tile is one day. Color and height show the number of contributions.</desc>
 <defs>
   <linearGradient id="background" x2="1" y2="1">
     <stop stop-color="#101b34"/><stop offset="0.56" stop-color="#10132d"/><stop offset="1" stop-color="#211436"/>
@@ -35,19 +35,19 @@
 <g font-family="system-ui, -apple-system, Segoe UI, sans-serif">
 <text x="36" y="68" fill="#f5f6ff" font-size="39" font-weight="750">A year on GitHub</text>
 <rect x="671.5" y="37.5" width="292" height="40" rx="20" fill="#151d39" stroke="#3d486e"/>
-<text x="817" y="63" font-size="16" text-anchor="middle" fill="#e0e8ff">28 Dec 2025 – 27 Dec 2026</text>
+<text x="817" y="63" font-size="16" text-anchor="middle" fill="#e0e8ff">28 Dec 2025 – 28 Dec 2026</text>
 <rect x="36.5" y="104.5" width="222" height="86" rx="14" fill="#141d38" stroke="#344161"/>
 <path d="M52 105h36" stroke="#5beedd" stroke-width="2" stroke-linecap="round"/>
 <text x="53" y="133" font-size="15" text-anchor="start" fill="#c3cfee">Contributions</text>
-<text x="53" y="173" fill="#5beedd" font-size="34" font-weight="750">149</text>
+<text x="53" y="173" fill="#5beedd" font-size="34" font-weight="750">153</text>
 <rect x="271.5" y="104.5" width="222" height="86" rx="14" fill="#141d38" stroke="#344161"/>
 <path d="M287 105h36" stroke="#ab9dff" stroke-width="2" stroke-linecap="round"/>
 <text x="288" y="133" font-size="15" text-anchor="start" fill="#c3cfee">Active days</text>
-<text x="288" y="173" fill="#ab9dff" font-size="34" font-weight="750">34</text>
+<text x="288" y="173" fill="#ab9dff" font-size="34" font-weight="750">35</text>
 <rect x="506.5" y="104.5" width="222" height="86" rx="14" fill="#141d38" stroke="#344161"/>
 <path d="M522 105h36" stroke="#ff8ccf" stroke-width="2" stroke-linecap="round"/>
 <text x="523" y="133" font-size="15" text-anchor="start" fill="#c3cfee">Longest streak</text>
-<text x="523" y="173" fill="#ff8ccf" font-size="34" font-weight="750">9 days</text>
+<text x="523" y="173" fill="#ff8ccf" font-size="34" font-weight="750">10 days</text>
 <rect x="741.5" y="104.5" width="222" height="86" rx="14" fill="#141d38" stroke="#344161"/>
 <path d="M757 105h36" stroke="#ffe091" stroke-width="2" stroke-linecap="round"/>
 <text x="758" y="133" font-size="15" text-anchor="start" fill="#c3cfee">Best day</text>
@@ -354,7 +354,7 @@
 <g><title>2026-10-01: 0 contributions</title><path d="M686.6 462.4l14 3.1v2.5l-14 -3.1z" fill="#131d39"/><path d="M710.6 456.2l-10 9.4v2.5l10 -9.4z" fill="#172543"/><path d="M696.6 453.1l14 3.1l-10 9.4l-14 -3.1z" fill="#202e50"/></g>
 <g><title>2026-09-11: 0 contributions</title><path d="M630.2 462.9l14 3.1v2.5l-14 -3.1z" fill="#131d39"/><path d="M654.2 456.6l-10 9.4v2.5l10 -9.4z" fill="#172543"/><path d="M640.2 453.5l14 3.1l-10 9.4l-14 -3.1z" fill="#202e50"/></g>
 <g><title>2026-08-22: 0 contributions</title><path d="M573.8 463.3l14 3.1v2.5l-14 -3.1z" fill="#131d39"/><path d="M597.8 457.1l-10 9.4v2.5l10 -9.4z" fill="#172543"/><path d="M583.8 453.9l14 3.1l-10 9.4l-14 -3.1z" fill="#202e50"/></g>
-<g><title>2026-12-27: 0 contributions</title><path d="M927.4 463.9l14 3.1v2.5l-14 -3.1z" fill="#131d39"/><path d="M951.4 457.6l-10 9.4v2.5l10 -9.4z" fill="#172543"/><path d="M937.4 454.5l14 3.1l-10 9.4l-14 -3.1z" fill="#202e50"/></g>
+<g><title>2026-12-27: 4 contributions</title><path d="M927.4 434.8l14 3.1v31.6l-14 -3.1z" fill="#7051ca"/><path d="M951.4 428.5l-10 9.4v31.6l10 -9.4z" fill="#48358d"/><path d="M937.4 425.4l14 3.1l-10 9.4l-14 -3.1z" fill="#ab9dff"/></g>
 <g><title>2026-12-07: 0 contributions</title><path d="M871.0 464.3l14 3.1v2.5l-14 -3.1z" fill="#131d39"/><path d="M895.0 458.1l-10 9.4v2.5l10 -9.4z" fill="#172543"/><path d="M881.0 454.9l14 3.1l-10 9.4l-14 -3.1z" fill="#202e50"/></g>
 <g><title>2026-11-17: 0 contributions</title><path d="M814.6 464.8l14 3.1v2.5l-14 -3.1z" fill="#131d39"/><path d="M838.6 458.5l-10 9.4v2.5l10 -9.4z" fill="#172543"/><path d="M824.6 455.4l14 3.1l-10 9.4l-14 -3.1z" fill="#202e50"/></g>
 <g><title>2026-10-28: 0 contributions</title><path d="M758.2 465.2l14 3.1v2.5l-14 -3.1z" fill="#131d39"/><path d="M782.2 459.0l-10 9.4v2.5l10 -9.4z" fill="#172543"/><path d="M768.2 455.9l14 3.1l-10 9.4l-14 -3.1z" fill="#202e50"/></g>
@@ -373,6 +373,7 @@
 <g><title>2026-10-22: 0 contributions</title><path d="M732.2 472.2l14 3.1v2.5l-14 -3.1z" fill="#131d39"/><path d="M756.2 465.9l-10 9.4v2.5l10 -9.4z" fill="#172543"/><path d="M742.2 462.8l14 3.1l-10 9.4l-14 -3.1z" fill="#202e50"/></g>
 <g><title>2026-10-02: 0 contributions</title><path d="M675.8 472.6l14 3.1v2.5l-14 -3.1z" fill="#131d39"/><path d="M699.8 466.4l-10 9.4v2.5l10 -9.4z" fill="#172543"/><path d="M685.8 463.2l14 3.1l-10 9.4l-14 -3.1z" fill="#202e50"/></g>
 <g><title>2026-09-12: 0 contributions</title><path d="M619.4 473.1l14 3.1v2.5l-14 -3.1z" fill="#131d39"/><path d="M643.4 466.8l-10 9.4v2.5l10 -9.4z" fill="#172543"/><path d="M629.4 463.7l14 3.1l-10 9.4l-14 -3.1z" fill="#202e50"/></g>
+<g><title>2026-12-28: 0 contributions</title><path d="M916.6 474.1l14 3.1v2.5l-14 -3.1z" fill="#131d39"/><path d="M940.6 467.8l-10 9.4v2.5l10 -9.4z" fill="#172543"/><path d="M926.6 464.7l14 3.1l-10 9.4l-14 -3.1z" fill="#202e50"/></g>
 <g><title>2026-12-08: 1 contributions</title><path d="M860.2 460.7l14 3.1v16.4l-14 -3.1z" fill="#218e97"/><path d="M884.2 454.4l-10 9.4v16.4l10 -9.4z" fill="#18616f"/><path d="M870.2 451.3l14 3.1l-10 9.4l-14 -3.1z" fill="#5beedd"/></g>
 <g><title>2026-11-18: 2 contributions</title><path d="M803.8 455.2l14 3.1v22.3l-14 -3.1z" fill="#218e97"/><path d="M827.8 448.9l-10 9.4v22.3l10 -9.4z" fill="#18616f"/><path d="M813.8 445.8l14 3.1l-10 9.4l-14 -3.1z" fill="#5beedd"/></g>
 <g><title>2026-10-29: 0 contributions</title><path d="M747.4 475.4l14 3.1v2.5l-14 -3.1z" fill="#131d39"/><path d="M771.4 469.2l-10 9.4v2.5l10 -9.4z" fill="#172543"/><path d="M757.4 466.1l14 3.1l-10 9.4l-14 -3.1z" fill="#202e50"/></g>
@@ -442,25 +443,25 @@
 <text x="796.6" y="542.0" font-size="13" text-anchor="middle" fill="#becbf0">Dec</text>
 <rect x="36.5" y="448.5" width="323" height="103" rx="14" fill="#111a35" stroke="#2e3a5c"/>
 <text x="52" y="472" font-size="15" text-anchor="start" fill="#eaf0ff">Monthly totals</text>
-<text x="343" y="472" font-size="12" text-anchor="end" fill="#89c4dd">Peak Dec 2026 · 81</text>
+<text x="343" y="472" font-size="12" text-anchor="end" fill="#89c4dd">Peak Dec 2026 · 85</text>
 <path d="M53 526.5H343" stroke="#354362"/>
 <rect x="56.0" y="524.0" width="14.4" height="2.0" rx="2" fill="#354362"><title>December 2025: 0 contributions</title></rect>
 <text x="63.2" y="543" font-size="11" text-anchor="middle" fill="#aebee2">Dec</text>
-<rect x="77.8" y="522.5" width="14.4" height="3.5" rx="2" fill="url(#monthly)"><title>January 2026: 3 contributions</title></rect>
+<rect x="77.8" y="522.6" width="14.4" height="3.4" rx="2" fill="url(#monthly)"><title>January 2026: 3 contributions</title></rect>
 <rect x="99.5" y="524.0" width="14.4" height="2.0" rx="2" fill="#354362"><title>February 2026: 0 contributions</title></rect>
 <rect x="121.3" y="524.0" width="14.4" height="2.0" rx="2" fill="#354362"><title>March 2026: 0 contributions</title></rect>
 <text x="128.5" y="543" font-size="11" text-anchor="middle" fill="#aebee2">Mar</text>
 <rect x="143.1" y="524.0" width="14.4" height="2.0" rx="2" fill="#354362"><title>April 2026: 0 contributions</title></rect>
-<rect x="164.8" y="522.5" width="14.4" height="3.5" rx="2" fill="url(#monthly)"><title>May 2026: 3 contributions</title></rect>
-<rect x="186.6" y="519.1" width="14.4" height="6.9" rx="2" fill="url(#monthly)"><title>June 2026: 10 contributions</title></rect>
+<rect x="164.8" y="522.6" width="14.4" height="3.4" rx="2" fill="url(#monthly)"><title>May 2026: 3 contributions</title></rect>
+<rect x="186.6" y="519.3" width="14.4" height="6.7" rx="2" fill="url(#monthly)"><title>June 2026: 10 contributions</title></rect>
 <text x="193.8" y="543" font-size="11" text-anchor="middle" fill="#aebee2">Jun</text>
 <rect x="208.4" y="524.0" width="14.4" height="2.0" rx="2" fill="#354362"><title>July 2026: 0 contributions</title></rect>
-<rect x="230.2" y="513.6" width="14.4" height="12.4" rx="2" fill="url(#monthly)"><title>August 2026: 21 contributions</title></rect>
+<rect x="230.2" y="514.1" width="14.4" height="11.9" rx="2" fill="url(#monthly)"><title>August 2026: 21 contributions</title></rect>
 <rect x="251.9" y="524.0" width="14.4" height="2.0" rx="2" fill="#354362"><title>September 2026: 0 contributions</title></rect>
 <text x="259.1" y="543" font-size="11" text-anchor="middle" fill="#aebee2">Sep</text>
-<rect x="273.7" y="513.6" width="14.4" height="12.4" rx="2" fill="url(#monthly)"><title>October 2026: 21 contributions</title></rect>
-<rect x="295.5" y="519.1" width="14.4" height="6.9" rx="2" fill="url(#monthly)"><title>November 2026: 10 contributions</title></rect>
-<rect x="317.2" y="484.0" width="14.4" height="42.0" rx="2" fill="url(#monthly)"><title>December 2026: 81 contributions</title></rect>
+<rect x="273.7" y="514.1" width="14.4" height="11.9" rx="2" fill="url(#monthly)"><title>October 2026: 21 contributions</title></rect>
+<rect x="295.5" y="519.3" width="14.4" height="6.7" rx="2" fill="url(#monthly)"><title>November 2026: 10 contributions</title></rect>
+<rect x="317.2" y="484.0" width="14.4" height="42.0" rx="2" fill="url(#monthly)"><title>December 2026: 85 contributions</title></rect>
 <text x="324.4" y="543" font-size="11" text-anchor="middle" fill="#aebee2">Dec</text>
 <rect x="36.5" y="566.5" width="927" height="38" rx="12" fill="#111a35" stroke="#344161"/>
 <text x="53" y="591" font-size="14" text-anchor="start" fill="#e2eaff">Contributions per day</text>
