@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="626" viewBox="0 0 1000 626" role="img" aria-labelledby="title description">
 <title id="title">A year on GitHub</title>
-<desc id="description">2025-12-28 to 2026-12-28. 153 contributions on 35 days. Longest streak: 10 days. Best day: 18 contributions. Each tile is one day. Color and height show the number of contributions.</desc>
+<desc id="description">2025-12-28 to 2026-12-29. 153 contributions on 35 days. Longest streak: 10 days. Best day: 18 contributions. Each tile is one day. Color and height show the number of contributions.</desc>
 <defs>
   <linearGradient id="background" x2="1" y2="1">
     <stop stop-color="#101b34"/><stop offset="0.56" stop-color="#10132d"/><stop offset="1" stop-color="#211436"/>
@@ -35,7 +35,7 @@
 <g font-family="system-ui, -apple-system, Segoe UI, sans-serif">
 <text x="36" y="68" fill="#f5f6ff" font-size="39" font-weight="750">A year on GitHub</text>
 <rect x="671.5" y="37.5" width="292" height="40" rx="20" fill="#151d39" stroke="#3d486e"/>
-<text x="817" y="63" font-size="16" text-anchor="middle" fill="#e0e8ff">28 Dec 2025 – 28 Dec 2026</text>
+<text x="817" y="63" font-size="16" text-anchor="middle" fill="#e0e8ff">28 Dec 2025 – 29 Dec 2026</text>
 <rect x="36.5" y="104.5" width="222" height="86" rx="14" fill="#141d38" stroke="#344161"/>
 <path d="M52 105h36" stroke="#5beedd" stroke-width="2" stroke-linecap="round"/>
 <text x="53" y="133" font-size="15" text-anchor="start" fill="#c3cfee">Contributions</text>
@@ -389,6 +389,7 @@
 <g><title>2026-11-12: 0 contributions</title><path d="M777.8 481.9l14 3.1v2.5l-14 -3.1z" fill="#131d39"/><path d="M801.8 475.7l-10 9.4v2.5l10 -9.4z" fill="#172543"/><path d="M787.8 472.6l14 3.1l-10 9.4l-14 -3.1z" fill="#202e50"/></g>
 <g><title>2026-10-23: 5 contributions</title><path d="M721.4 449.3l14 3.1v35.6l-14 -3.1z" fill="#7051ca"/><path d="M745.4 443.0l-10 9.4v35.6l10 -9.4z" fill="#48358d"/><path d="M731.4 439.9l14 3.1l-10 9.4l-14 -3.1z" fill="#ab9dff"/></g>
 <g><title>2026-10-03: 5 contributions</title><path d="M665.0 449.8l14 3.1v35.6l-14 -3.1z" fill="#7051ca"/><path d="M689.0 443.5l-10 9.4v35.6l10 -9.4z" fill="#48358d"/><path d="M675.0 440.4l14 3.1l-10 9.4l-14 -3.1z" fill="#ab9dff"/></g>
+<g><title>2026-12-29: 0 contributions</title><path d="M905.8 484.3l14 3.1v2.5l-14 -3.1z" fill="#131d39"/><path d="M929.8 478.0l-10 9.4v2.5l10 -9.4z" fill="#172543"/><path d="M915.8 474.9l14 3.1l-10 9.4l-14 -3.1z" fill="#202e50"/></g>
 <g><title>2026-12-09: 8 contributions</title><path d="M849.4 441.1l14 3.1v46.1l-14 -3.1z" fill="#cb4b98"/><path d="M873.4 434.8l-10 9.4v46.1l10 -9.4z" fill="#8d306b"/><path d="M859.4 431.7l14 3.1l-10 9.4l-14 -3.1z" fill="#ff8ccf"/></g>
 <g><title>2026-11-19: 6 contributions</title><path d="M793.0 448.4l14 3.1v39.3l-14 -3.1z" fill="#cb4b98"/><path d="M817.0 442.1l-10 9.4v39.3l10 -9.4z" fill="#8d306b"/><path d="M803.0 439.0l14 3.1l-10 9.4l-14 -3.1z" fill="#ff8ccf"/></g>
 <g><title>2026-10-30: 0 contributions</title><path d="M736.6 485.6l14 3.1v2.5l-14 -3.1z" fill="#131d39"/><path d="M760.6 479.4l-10 9.4v2.5l10 -9.4z" fill="#172543"/><path d="M746.6 476.2l14 3.1l-10 9.4l-14 -3.1z" fill="#202e50"/></g>
